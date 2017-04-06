@@ -4,9 +4,7 @@ The following is a list of pre-generated Action Replay DS(i) codes for connectin
 
 
 
-
-
-
+[A](./AR Codes#A) | [B](./AR Codes#B) | [C](./AR Codes#C)
 
 
 ## A
