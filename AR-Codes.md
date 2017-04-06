@@ -2,6 +2,23 @@
 
 The following is a list of pre-generated Action Replay DS(i) codes for connecting to a new server.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 #### Pokemon  
 Ongoing list of Pokemon NoSSL Codes:  
 https://github.com/mm201/pkmn-classic-framework/issues/11
