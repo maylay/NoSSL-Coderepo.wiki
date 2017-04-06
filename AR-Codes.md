@@ -8,6 +8,8 @@ The following is a list of pre-generated Action Replay DS(i) codes for connectin
 [A](#A) | [B](#B) | [C](#C)
 [X](#x) | [Y](#y) | [Z](#z)
 
+[X](#x) | [Y](#y) | [Z](./AR-Codes#z)
+
 ## A
 ## B
 ## C
