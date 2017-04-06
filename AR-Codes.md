@@ -4,9 +4,9 @@ The following is a list of pre-generated Action Replay DS(i) codes for connectin
 
 
 
+[A](#a) | [B](#b) | [C](#c)
 [A](#A) | [B](#B) | [C](#C)
-[A](#A) | [B](#B) | [C](#C)
-[X](#X) | [Y](#Y) | [Z](#Z)
+[X](#x) | [Y](#y) | [Z](#z)
 
 ## A
 ## B
