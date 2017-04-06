@@ -9,6 +9,11 @@ The following is a list of pre-generated Action Replay DS(i) codes for connectin
 
 
 
+## A
+## B
+## C
+## D
+
 
 
 
@@ -21,7 +26,8 @@ The following is a list of pre-generated Action Replay DS(i) codes for connectin
 
 #### Pokemon  
 Ongoing list of Pokemon NoSSL Codes:  
-https://github.com/mm201/pkmn-classic-framework/issues/11
+https://github.com/mm201/pkmn-classic-framework/issues/11  
+
 
 #### Diddy Kong Racing DS (US)
 ```
@@ -41,6 +47,12 @@ D2E4F10D 0009000A
 02074890 FAFE2FBA
 D2000000 00000000
 ```
+
+## E
+## F
+## G
+
+
 
 #### GRID (US) Untested
 ```
@@ -62,6 +74,11 @@ D2DEAF2D 015E0012
 D2000000 00000000
 ```
 
+## H
+## I
+## J
+
+
 #### Jump! Ultimate Stars (JP)
 ```
 [AJUJ] JUS
@@ -80,6 +97,12 @@ D2EAFCCD 01200035
 02055680 FAFEAAEC
 D2000000 00000000
 ```
+
+## K
+## L
+## M
+
+
 
 #### Mario Kart DS (EU)
 ```
@@ -138,6 +161,10 @@ D2EA18F1 03C50151
 D2000000 00000000
 ```
 
+
+## N
+
+
 #### Nanostray 2 (US) Untested
 ```
 [ANXE] NANOSTRAY2
@@ -178,6 +205,10 @@ D2DE3A85 0009000A
 D2000000 00000000
 ```
 
+## O
+## P
+
+
 #### Phantasy Star Zero (US)
 ```
 [C24E] PSZERO
@@ -216,6 +247,10 @@ D2E11CCD 015E0012
 D2000000 00000000
 ```
 
+## Q
+## R
+
+
 #### Ragnarok DS (US)
 ```
 [YRBE] RAGNAROKDS
@@ -236,6 +271,9 @@ D2ED6441 015E0012
 D2000000 00000000
 ```
 
+## S
+
+
 #### Star Fox Command (US)
 ```
 [ASFE] STARFOX CMD
@@ -255,6 +293,9 @@ D2F54B05 03D9014B
 D2000000 00000000
 ```
 
+## T
+
+
 #### Tetris DS (US)
 ```
 [ATRE] TETRIS DS
@@ -273,3 +314,10 @@ D2E81E55 03BB0151
 02008060 FAFFE0B7
 D2000000 00000000
 ```
+
+## U
+## V
+## W
+## X
+## Y
+## Z
