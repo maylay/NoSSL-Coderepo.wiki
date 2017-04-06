@@ -24,9 +24,7 @@ The following is a list of pre-generated Action Replay DS(i) codes for connectin
 
 
 
-#### Pokemon  
-Ongoing list of Pokemon NoSSL Codes:  
-https://github.com/mm201/pkmn-classic-framework/issues/11  
+
 
 
 #### Diddy Kong Racing DS (US)
@@ -253,6 +251,9 @@ D2E11CCD 015E0012
 0206861C FAFE5ECF
 D2000000 00000000
 ```
+#### Pokemon  
+Ongoing list of Pokemon NoSSL Codes:  
+https://github.com/mm201/pkmn-classic-framework/issues/11  
 
 ## Q
 
